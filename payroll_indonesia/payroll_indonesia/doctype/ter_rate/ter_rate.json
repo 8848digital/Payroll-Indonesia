@@ -1,0 +1,59 @@
+{
+ "actions": [],
+ "creation": "2026-10-27 17:00:00.000000",
+ "modified": "2026-10-27 17:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "TER Rate",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "ter_category",
+  "income_from",
+  "income_to",
+  "rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "ter_category",
+   "fieldtype": "Select",
+   "label": "TER Category",
+   "options": "A\nB\nC",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "income_from",
+   "fieldtype": "Currency",
+   "label": "Monthly Gross From",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 3
+  },
+  {
+   "fieldname": "income_to",
+   "fieldtype": "Currency",
+   "label": "Monthly Gross To",
+   "in_list_view": 1,
+   "columns": 3,
+   "description": "0 = no upper limit"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Percent",
+   "label": "Rate",
+   "in_list_view": 1,
+   "columns": 2
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "permissions": [],
+ "editable_grid": 1
+}

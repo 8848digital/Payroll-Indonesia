@@ -1,0 +1,238 @@
+{
+ "actions": [],
+ "creation": "2026-10-27 17:00:00.000000",
+ "modified": "2026-10-27 21:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "Payroll Indonesia Settings",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "period_tab",
+  "period_section",
+  "period_cutoffs",
+  "pph21_tab",
+  "biaya_jabatan_section",
+  "biaya_jabatan_rate",
+  "biaya_jabatan_column",
+  "biaya_jabatan_cap",
+  "ptkp_section",
+  "ptkp_rates",
+  "ter_section",
+  "ter_rates",
+  "progressive_section",
+  "progressive_rates",
+  "bpjs_tab",
+  "kesehatan_section",
+  "kesehatan_employer_rate",
+  "kesehatan_employee_rate",
+  "kesehatan_column",
+  "kesehatan_wage_cap",
+  "jht_section",
+  "jht_employer_rate",
+  "jht_employee_rate",
+  "jht_column",
+  "jp_section",
+  "jp_employer_rate",
+  "jp_employee_rate",
+  "jp_column",
+  "jp_wage_cap",
+  "jkk_jkm_section",
+  "jkm_rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "period_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payroll Period"
+  },
+  {
+   "fieldname": "period_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "period_cutoffs",
+   "fieldtype": "Table",
+   "label": "Payroll Period per Company",
+   "options": "Payroll Period Cutoff",
+   "description": "A company not listed is paid by calendar month"
+  },
+  {
+   "fieldname": "pph21_tab",
+   "fieldtype": "Tab Break",
+   "label": "PPh 21"
+  },
+  {
+   "fieldname": "biaya_jabatan_section",
+   "fieldtype": "Section Break",
+   "label": "Biaya Jabatan"
+  },
+  {
+   "fieldname": "biaya_jabatan_rate",
+   "fieldtype": "Percent",
+   "label": "Biaya Jabatan Rate",
+   "default": "5"
+  },
+  {
+   "fieldname": "biaya_jabatan_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "biaya_jabatan_cap",
+   "fieldtype": "Currency",
+   "label": "Biaya Jabatan Cap (per year)",
+   "default": "6000000"
+  },
+  {
+   "fieldname": "ptkp_section",
+   "fieldtype": "Section Break",
+   "label": "PTKP and TER Category"
+  },
+  {
+   "fieldname": "ptkp_rates",
+   "fieldtype": "Table",
+   "label": "PTKP",
+   "options": "PTKP Rate"
+  },
+  {
+   "fieldname": "ter_section",
+   "fieldtype": "Section Break",
+   "label": "TER Monthly Rates (January to November)"
+  },
+  {
+   "fieldname": "ter_rates",
+   "fieldtype": "Table",
+   "label": "TER Rates",
+   "options": "TER Rate"
+  },
+  {
+   "fieldname": "progressive_section",
+   "fieldtype": "Section Break",
+   "label": "Progressive Rates (December, annual)"
+  },
+  {
+   "fieldname": "progressive_rates",
+   "fieldtype": "Table",
+   "label": "Progressive Rates",
+   "options": "Progressive Tax Rate"
+  },
+  {
+   "fieldname": "bpjs_tab",
+   "fieldtype": "Tab Break",
+   "label": "BPJS"
+  },
+  {
+   "fieldname": "kesehatan_section",
+   "fieldtype": "Section Break",
+   "label": "BPJS Kesehatan"
+  },
+  {
+   "fieldname": "kesehatan_employer_rate",
+   "fieldtype": "Percent",
+   "label": "Employer Rate",
+   "default": "4"
+  },
+  {
+   "fieldname": "kesehatan_employee_rate",
+   "fieldtype": "Percent",
+   "label": "Employee Rate",
+   "default": "1"
+  },
+  {
+   "fieldname": "kesehatan_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "kesehatan_wage_cap",
+   "fieldtype": "Currency",
+   "label": "Wage Cap",
+   "default": "12000000"
+  },
+  {
+   "fieldname": "jht_section",
+   "fieldtype": "Section Break",
+   "label": "BPJS Ketenagakerjaan: JHT"
+  },
+  {
+   "fieldname": "jht_employer_rate",
+   "fieldtype": "Percent",
+   "label": "Employer Rate",
+   "default": "3.7"
+  },
+  {
+   "fieldname": "jht_employee_rate",
+   "fieldtype": "Percent",
+   "label": "Employee Rate",
+   "default": "2"
+  },
+  {
+   "fieldname": "jht_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "jp_section",
+   "fieldtype": "Section Break",
+   "label": "BPJS Ketenagakerjaan: JP"
+  },
+  {
+   "fieldname": "jp_employer_rate",
+   "fieldtype": "Percent",
+   "label": "Employer Rate",
+   "default": "2"
+  },
+  {
+   "fieldname": "jp_employee_rate",
+   "fieldtype": "Percent",
+   "label": "Employee Rate",
+   "default": "1"
+  },
+  {
+   "fieldname": "jp_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "jp_wage_cap",
+   "fieldtype": "Currency",
+   "label": "Wage Cap",
+   "default": "10547400",
+   "description": "Updated by BPJS every March"
+  },
+  {
+   "fieldname": "jkk_jkm_section",
+   "fieldtype": "Section Break",
+   "label": "BPJS Ketenagakerjaan: JKM (employer)"
+  },
+  {
+   "fieldname": "jkm_rate",
+   "fieldtype": "Percent",
+   "label": "JKM Rate",
+   "default": "0.3",
+   "description": "JKK is per employee: JKK Risk Class on the Employee"
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "issingle": 1,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "HR User",
+   "read": 1
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "actions": [],
+ "creation": "2026-10-27 17:00:00.000000",
+ "modified": "2026-10-27 17:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "Payroll Period Cutoff",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "company",
+  "cutoff_day"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 6
+  },
+  {
+   "fieldname": "cutoff_day",
+   "fieldtype": "Int",
+   "label": "Period Starts On Day",
+   "in_list_view": 1,
+   "reqd": 1,
+   "default": "1",
+   "columns": 4,
+   "description": "1 = calendar month; 25 = 25th of the previous month to the 24th"
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "permissions": [],
+ "editable_grid": 1
+}

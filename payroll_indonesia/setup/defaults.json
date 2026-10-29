@@ -1,0 +1,865 @@
+{
+ "ptkp": [
+  {
+   "tax_status": "TK/0",
+   "ptkp_amount": 54000000.0,
+   "ter_category": "A"
+  },
+  {
+   "tax_status": "TK/1",
+   "ptkp_amount": 58500000.0,
+   "ter_category": "A"
+  },
+  {
+   "tax_status": "TK/2",
+   "ptkp_amount": 63000000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "TK/3",
+   "ptkp_amount": 67500000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "K/0",
+   "ptkp_amount": 58500000.0,
+   "ter_category": "A"
+  },
+  {
+   "tax_status": "K/1",
+   "ptkp_amount": 63000000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "K/2",
+   "ptkp_amount": 67500000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "K/3",
+   "ptkp_amount": 72000000.0,
+   "ter_category": "C"
+  },
+  {
+   "tax_status": "HB/0",
+   "ptkp_amount": 58500000.0,
+   "ter_category": "A"
+  },
+  {
+   "tax_status": "HB/1",
+   "ptkp_amount": 63000000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "HB/2",
+   "ptkp_amount": 67500000.0,
+   "ter_category": "B"
+  },
+  {
+   "tax_status": "HB/3",
+   "ptkp_amount": 72000000.0,
+   "ter_category": "C"
+  }
+ ],
+ "ter_rates": [
+  {
+   "ter_category": "A",
+   "income_from": 0.0,
+   "income_to": 5400000.0,
+   "rate": 0.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 5400001.0,
+   "income_to": 5650000.0,
+   "rate": 0.25
+  },
+  {
+   "ter_category": "A",
+   "income_from": 5650001.0,
+   "income_to": 5950000.0,
+   "rate": 0.5
+  },
+  {
+   "ter_category": "A",
+   "income_from": 5950001.0,
+   "income_to": 6300000.0,
+   "rate": 0.75
+  },
+  {
+   "ter_category": "A",
+   "income_from": 6300001.0,
+   "income_to": 6750000.0,
+   "rate": 1.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 6750001.0,
+   "income_to": 7500000.0,
+   "rate": 1.25
+  },
+  {
+   "ter_category": "A",
+   "income_from": 7500001.0,
+   "income_to": 8550000.0,
+   "rate": 1.5
+  },
+  {
+   "ter_category": "A",
+   "income_from": 8550001.0,
+   "income_to": 9650000.0,
+   "rate": 1.75
+  },
+  {
+   "ter_category": "A",
+   "income_from": 9650001.0,
+   "income_to": 10050000.0,
+   "rate": 2.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 10050001.0,
+   "income_to": 10350000.0,
+   "rate": 2.25
+  },
+  {
+   "ter_category": "A",
+   "income_from": 10350001.0,
+   "income_to": 10700000.0,
+   "rate": 2.5
+  },
+  {
+   "ter_category": "A",
+   "income_from": 10700001.0,
+   "income_to": 11050000.0,
+   "rate": 3.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 11050001.0,
+   "income_to": 11600000.0,
+   "rate": 3.5
+  },
+  {
+   "ter_category": "A",
+   "income_from": 11600001.0,
+   "income_to": 12500000.0,
+   "rate": 4.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 12500001.0,
+   "income_to": 13750000.0,
+   "rate": 5.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 13750001.0,
+   "income_to": 15100000.0,
+   "rate": 6.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 15100001.0,
+   "income_to": 16950000.0,
+   "rate": 7.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 16950001.0,
+   "income_to": 19750000.0,
+   "rate": 8.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 19750001.0,
+   "income_to": 24150000.0,
+   "rate": 9.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 24150001.0,
+   "income_to": 26450000.0,
+   "rate": 10.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 26450001.0,
+   "income_to": 28000000.0,
+   "rate": 11.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 28000001.0,
+   "income_to": 30050000.0,
+   "rate": 12.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 30050001.0,
+   "income_to": 32400000.0,
+   "rate": 13.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 32400001.0,
+   "income_to": 35400000.0,
+   "rate": 14.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 35400001.0,
+   "income_to": 39100000.0,
+   "rate": 15.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 39100001.0,
+   "income_to": 43850000.0,
+   "rate": 16.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 43850001.0,
+   "income_to": 47800000.0,
+   "rate": 17.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 47800001.0,
+   "income_to": 51400000.0,
+   "rate": 18.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 51400001.0,
+   "income_to": 56300000.0,
+   "rate": 19.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 56300001.0,
+   "income_to": 62200000.0,
+   "rate": 20.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 62200001.0,
+   "income_to": 68600000.0,
+   "rate": 21.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 68600001.0,
+   "income_to": 77500000.0,
+   "rate": 22.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 77500001.0,
+   "income_to": 89000000.0,
+   "rate": 23.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 89000001.0,
+   "income_to": 103000000.0,
+   "rate": 24.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 103000001.0,
+   "income_to": 125000000.0,
+   "rate": 25.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 125000001.0,
+   "income_to": 157000000.0,
+   "rate": 26.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 157000001.0,
+   "income_to": 206000000.0,
+   "rate": 27.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 206000001.0,
+   "income_to": 337000000.0,
+   "rate": 28.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 337000001.0,
+   "income_to": 454000000.0,
+   "rate": 29.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 454000001.0,
+   "income_to": 550000000.0,
+   "rate": 30.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 550000001.0,
+   "income_to": 695000000.0,
+   "rate": 31.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 695000001.0,
+   "income_to": 910000000.0,
+   "rate": 32.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 910000001.0,
+   "income_to": 1400000000.0,
+   "rate": 33.0
+  },
+  {
+   "ter_category": "A",
+   "income_from": 1400000001.0,
+   "income_to": 0.0,
+   "rate": 34.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 0.0,
+   "income_to": 6200000.0,
+   "rate": 0.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 6200001.0,
+   "income_to": 6500000.0,
+   "rate": 0.25
+  },
+  {
+   "ter_category": "B",
+   "income_from": 6500001.0,
+   "income_to": 6850000.0,
+   "rate": 0.5
+  },
+  {
+   "ter_category": "B",
+   "income_from": 6850001.0,
+   "income_to": 7300000.0,
+   "rate": 0.75
+  },
+  {
+   "ter_category": "B",
+   "income_from": 7300001.0,
+   "income_to": 9200000.0,
+   "rate": 1.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 9200001.0,
+   "income_to": 10750000.0,
+   "rate": 1.5
+  },
+  {
+   "ter_category": "B",
+   "income_from": 10750001.0,
+   "income_to": 11250000.0,
+   "rate": 2.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 11250001.0,
+   "income_to": 11600000.0,
+   "rate": 2.5
+  },
+  {
+   "ter_category": "B",
+   "income_from": 11600001.0,
+   "income_to": 12600000.0,
+   "rate": 3.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 12600001.0,
+   "income_to": 13600000.0,
+   "rate": 4.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 13600001.0,
+   "income_to": 14950000.0,
+   "rate": 5.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 14950001.0,
+   "income_to": 16400000.0,
+   "rate": 6.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 16400001.0,
+   "income_to": 18450000.0,
+   "rate": 7.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 18450001.0,
+   "income_to": 21850000.0,
+   "rate": 8.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 21850001.0,
+   "income_to": 26000000.0,
+   "rate": 9.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 26000001.0,
+   "income_to": 27700000.0,
+   "rate": 10.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 27700001.0,
+   "income_to": 29350000.0,
+   "rate": 11.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 29350001.0,
+   "income_to": 31450000.0,
+   "rate": 12.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 31450001.0,
+   "income_to": 33950000.0,
+   "rate": 13.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 33950001.0,
+   "income_to": 37100000.0,
+   "rate": 14.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 37100001.0,
+   "income_to": 41100000.0,
+   "rate": 15.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 41100001.0,
+   "income_to": 45800000.0,
+   "rate": 16.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 45800001.0,
+   "income_to": 49500000.0,
+   "rate": 17.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 49500001.0,
+   "income_to": 53800000.0,
+   "rate": 18.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 53800001.0,
+   "income_to": 58500000.0,
+   "rate": 19.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 58500001.0,
+   "income_to": 64000000.0,
+   "rate": 20.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 64000001.0,
+   "income_to": 71000000.0,
+   "rate": 21.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 71000001.0,
+   "income_to": 80000000.0,
+   "rate": 22.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 80000001.0,
+   "income_to": 93000000.0,
+   "rate": 23.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 93000001.0,
+   "income_to": 109000000.0,
+   "rate": 24.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 109000001.0,
+   "income_to": 129000000.0,
+   "rate": 25.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 129000001.0,
+   "income_to": 163000000.0,
+   "rate": 26.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 163000001.0,
+   "income_to": 211000000.0,
+   "rate": 27.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 211000001.0,
+   "income_to": 374000000.0,
+   "rate": 28.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 374000001.0,
+   "income_to": 459000000.0,
+   "rate": 29.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 459000001.0,
+   "income_to": 555000000.0,
+   "rate": 30.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 555000001.0,
+   "income_to": 704000000.0,
+   "rate": 31.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 704000001.0,
+   "income_to": 957000000.0,
+   "rate": 32.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 957000001.0,
+   "income_to": 1405000000.0,
+   "rate": 33.0
+  },
+  {
+   "ter_category": "B",
+   "income_from": 1405000001.0,
+   "income_to": 0.0,
+   "rate": 34.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 0.0,
+   "income_to": 6600000.0,
+   "rate": 0.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 6600001.0,
+   "income_to": 6950000.0,
+   "rate": 0.25
+  },
+  {
+   "ter_category": "C",
+   "income_from": 6950001.0,
+   "income_to": 7350000.0,
+   "rate": 0.5
+  },
+  {
+   "ter_category": "C",
+   "income_from": 7350001.0,
+   "income_to": 7800000.0,
+   "rate": 0.75
+  },
+  {
+   "ter_category": "C",
+   "income_from": 7800001.0,
+   "income_to": 8850000.0,
+   "rate": 1.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 8850001.0,
+   "income_to": 9880000.0,
+   "rate": 1.25
+  },
+  {
+   "ter_category": "C",
+   "income_from": 9880001.0,
+   "income_to": 10950000.0,
+   "rate": 1.5
+  },
+  {
+   "ter_category": "C",
+   "income_from": 10950001.0,
+   "income_to": 11200000.0,
+   "rate": 1.75
+  },
+  {
+   "ter_category": "C",
+   "income_from": 11200001.0,
+   "income_to": 12050000.0,
+   "rate": 2.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 12050001.0,
+   "income_to": 12950000.0,
+   "rate": 3.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 12950001.0,
+   "income_to": 14150000.0,
+   "rate": 4.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 14150001.0,
+   "income_to": 15550000.0,
+   "rate": 5.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 15550001.0,
+   "income_to": 17050000.0,
+   "rate": 6.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 17050001.0,
+   "income_to": 19500000.0,
+   "rate": 7.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 19500001.0,
+   "income_to": 22700000.0,
+   "rate": 8.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 22700001.0,
+   "income_to": 26600000.0,
+   "rate": 9.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 26600001.0,
+   "income_to": 28100000.0,
+   "rate": 10.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 28100001.0,
+   "income_to": 30100000.0,
+   "rate": 11.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 30100001.0,
+   "income_to": 32600000.0,
+   "rate": 12.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 32600001.0,
+   "income_to": 35400000.0,
+   "rate": 13.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 35400001.0,
+   "income_to": 38900000.0,
+   "rate": 14.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 38900001.0,
+   "income_to": 43000000.0,
+   "rate": 15.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 43000001.0,
+   "income_to": 47400000.0,
+   "rate": 16.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 47400001.0,
+   "income_to": 51200000.0,
+   "rate": 17.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 51200001.0,
+   "income_to": 55800000.0,
+   "rate": 18.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 55800001.0,
+   "income_to": 60400000.0,
+   "rate": 19.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 60400001.0,
+   "income_to": 66700000.0,
+   "rate": 20.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 66700001.0,
+   "income_to": 74500000.0,
+   "rate": 21.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 74500001.0,
+   "income_to": 83200000.0,
+   "rate": 22.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 83200001.0,
+   "income_to": 95600000.0,
+   "rate": 23.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 95600001.0,
+   "income_to": 110000000.0,
+   "rate": 24.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 110000001.0,
+   "income_to": 134000000.0,
+   "rate": 25.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 134000001.0,
+   "income_to": 169000000.0,
+   "rate": 26.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 169000001.0,
+   "income_to": 221000000.0,
+   "rate": 27.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 221000001.0,
+   "income_to": 390000000.0,
+   "rate": 28.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 390000001.0,
+   "income_to": 463000000.0,
+   "rate": 29.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 463000001.0,
+   "income_to": 561000000.0,
+   "rate": 30.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 561000001.0,
+   "income_to": 709000000.0,
+   "rate": 31.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 709000001.0,
+   "income_to": 965000000.0,
+   "rate": 32.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 965000001.0,
+   "income_to": 1419000000.0,
+   "rate": 33.0
+  },
+  {
+   "ter_category": "C",
+   "income_from": 1419000001.0,
+   "income_to": 0.0,
+   "rate": 34.0
+  }
+ ],
+ "progressive_rates": [
+  {
+   "pkp_from": 0,
+   "pkp_to": 60000000,
+   "rate": 5
+  },
+  {
+   "pkp_from": 60000000,
+   "pkp_to": 250000000,
+   "rate": 15
+  },
+  {
+   "pkp_from": 250000000,
+   "pkp_to": 500000000,
+   "rate": 25
+  },
+  {
+   "pkp_from": 500000000,
+   "pkp_to": 5000000000,
+   "rate": 30
+  },
+  {
+   "pkp_from": 5000000000,
+   "pkp_to": 0,
+   "rate": 35
+  }
+ ],
+ "jkk_risk_classes": [
+  {
+   "risk_class_name": "Sangat Rendah",
+   "rate": 0.24
+  },
+  {
+   "risk_class_name": "Rendah",
+   "rate": 0.54
+  },
+  {
+   "risk_class_name": "Sedang",
+   "rate": 0.89
+  },
+  {
+   "risk_class_name": "Tinggi",
+   "rate": 1.27
+  },
+  {
+   "risk_class_name": "Sangat Tinggi",
+   "rate": 1.74
+  }
+ ]
+}

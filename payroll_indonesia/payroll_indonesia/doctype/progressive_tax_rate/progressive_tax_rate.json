@@ -1,0 +1,50 @@
+{
+ "actions": [],
+ "creation": "2026-10-27 17:00:00.000000",
+ "modified": "2026-10-27 17:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "Progressive Tax Rate",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "pkp_from",
+  "pkp_to",
+  "rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "pkp_from",
+   "fieldtype": "Currency",
+   "label": "Annual PKP From",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 4
+  },
+  {
+   "fieldname": "pkp_to",
+   "fieldtype": "Currency",
+   "label": "Annual PKP To",
+   "in_list_view": 1,
+   "columns": 4,
+   "description": "0 = no upper limit"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Percent",
+   "label": "Rate",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "permissions": [],
+ "editable_grid": 1
+}

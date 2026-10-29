@@ -262,3 +262,36 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+after_install = "payroll_indonesia.setup.install.after_install"
+after_migrate = "payroll_indonesia.setup.install.after_migrate"
+
+# BPJS and PPh 21 on the Salary Slip (salary_slip.py), where HRMS lets a country add its deductions
+regional_overrides = {
+	"Indonesia": {
+		"hrms.payroll.doctype.salary_slip.salary_slip.apply_regional_deductions": "payroll_indonesia.salary_slip.apply_regional_deductions",
+	},
+}
+
+# the payroll month by the company's cutoff (period.py)
+override_whitelisted_methods = {
+	"hrms.payroll.doctype.payroll_entry.payroll_entry.get_start_end_dates": "payroll_indonesia.period.get_start_end_dates",
+}
+
+doctype_js = {
+	"Payroll Entry": "public/js/payroll_entry.js",
+}
+
+doc_events = {
+	"Salary Slip": {
+		"before_validate": "payroll_indonesia.period.set_slip_period",
+		"validate": "payroll_indonesia.salary_slip.note_totals",
+	},
+}
+
+jinja = {
+	"methods": [
+		"payroll_indonesia.jinja.pi_payslip",
+		"payroll_indonesia.jinja.pi_amount",
+	],
+}

@@ -1,0 +1,162 @@
+{
+ "actions": [],
+ "creation": "2026-11-19 14:00:00.000000",
+ "modified": "2026-11-19 15:30:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "Minimum Wage Year",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "year",
+  "ump_count",
+  "column_break_counts",
+  "umk_count",
+  "summary_section",
+  "highest_ump",
+  "highest_ump_region",
+  "column_break_lowest",
+  "lowest_ump",
+  "lowest_ump_region",
+  "column_break_average",
+  "average_ump",
+  "wages_section",
+  "wages_html",
+  "notes_section",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "label": "Tahun",
+   "reqd": 1,
+   "unique": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_counts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ump_count",
+   "fieldtype": "Int",
+   "label": "Jumlah UMP",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "Provinsi yang UMP tahun ini sudah dicatat (dari 38 provinsi)."
+  },
+  {
+   "fieldname": "umk_count",
+   "fieldtype": "Int",
+   "label": "Jumlah UMK",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "Kabupaten/kota yang UMK tahun ini sudah dicatat."
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Ringkasan UMP"
+  },
+  {
+   "fieldname": "highest_ump",
+   "fieldtype": "Currency",
+   "label": "UMP Tertinggi",
+   "options": "IDR",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "highest_ump_region",
+   "fieldtype": "Data",
+   "label": "Provinsi Tertinggi",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lowest",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lowest_ump",
+   "fieldtype": "Currency",
+   "label": "UMP Terendah",
+   "options": "IDR",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "lowest_ump_region",
+   "fieldtype": "Data",
+   "label": "Provinsi Terendah",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_average",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "average_ump",
+   "fieldtype": "Currency",
+   "label": "Rata-rata UMP",
+   "options": "IDR",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wages_section",
+   "fieldtype": "Section Break",
+   "label": "UMP & UMK"
+  },
+  {
+   "fieldname": "wages_html",
+   "fieldtype": "HTML",
+   "label": "UMP & UMK"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Catatan",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Catatan"
+  }
+ ],
+ "sort_field": "year",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "field:year",
+ "naming_rule": "By fieldname",
+ "quick_entry": 0,
+ "track_changes": 1,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "HR User",
+   "read": 1,
+   "report": 1
+  }
+ ]
+}

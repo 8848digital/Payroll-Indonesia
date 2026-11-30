@@ -2,7 +2,8 @@
 (regional_overrides: SalarySlip.apply_regional_deductions, run by calculate_net_pay after the earnings and the
 structure's deductions and before the totals).
 
-BPJS: on the BPJS wage (the earnings marked Part of BPJS Wage), Kesehatan and JP up to their wage caps, JKK at the
+BPJS: on the BPJS wage (the earnings marked Part of BPJS Wage; not under the upah minimum where the employee
+works, Minimum Wage), Kesehatan and JP up to their wage caps, JKK at the
 employee's JKK Risk Class; an exempted programme (Employee) is left out on both sides.
 
 PPh 21 (PP 58/2023, PMK 168/2023): January to November the monthly TER rate of the employee's category on the
@@ -63,9 +64,19 @@ def set_row(slip, table, component, role, amount):
 # BPJS ----------------------------------------------------------------------------------------------------------
 
 
+def bpjs_amount(row):
+	"""A BPJS wage component's amount for the month in full (user, 2026-11-10: "iuran BPJS penuh satu bulan"): BPJS bills
+	per month of membership, so a month joined or left mid-period (or with unpaid leave) still pays the whole month's
+	contributions, while the salary itself is prorated by payment days (HRMS keeps the unprorated amount in
+	default_amount)."""
+	if row.depends_on_payment_days and flt(row.default_amount):
+		return flt(row.default_amount)
+	return flt(row.amount)
+
+
 def work_out_bpjs(slip, settings, employee):
 	wage = sum(
-		flt(row.amount)
+		bpjs_amount(row)
 		for row in slip.earnings
 		if frappe.get_cached_value("Salary Component", row.salary_component, "pi_bpjs_wage")
 	)
@@ -85,20 +96,34 @@ def work_out_bpjs(slip, settings, employee):
 	def pct(base, rate):
 		return round_half_up(base * flt(rate) / 100)
 
+	# the wage the contributions are worked out on: the BPJS wage, raised to the upah minimum (UMK / UMP) where the
+	# employee works when under it (Settings > BPJS from Upah Minimum; user 2026-11-19)
+	base = wage
+	slip.pi_minimum_wage = slip.pi_minimum_wage_ref = slip.pi_bpjs_base = None
+	if cint(settings.get("bpjs_minimum_wage_floor")):
+		from payroll_indonesia.payroll_indonesia.doctype.minimum_wage.minimum_wage import employee_minimum_wage
+
+		minimum = employee_minimum_wage(employee, slip.end_date or slip.posting_date)
+		if minimum and wage < flt(minimum.amount):
+			base = flt(minimum.amount)
+			slip.pi_minimum_wage = base
+			slip.pi_minimum_wage_ref = minimum.name
+			slip.pi_bpjs_base = base
+
 	def capped(cap):
-		return min(wage, flt(cap)) if flt(cap) else wage
+		return min(base, flt(cap)) if flt(cap) else base
 
 	kesehatan, jp = capped(settings.kesehatan_wage_cap), capped(settings.jp_wage_cap)
 	amounts = {
-		roles.JKK_EMPLOYER: pct(wage, jkk_rate),
-		roles.JKM_EMPLOYER: pct(wage, settings.jkm_rate),
+		roles.JKK_EMPLOYER: pct(base, jkk_rate),
+		roles.JKM_EMPLOYER: pct(base, settings.jkm_rate),
 	}
 	if not employee.get("bpjs_kesehatan_exempt"):
 		amounts[roles.KESEHATAN_EMPLOYER] = pct(kesehatan, settings.kesehatan_employer_rate)
 		amounts[roles.KESEHATAN_EMPLOYEE] = pct(kesehatan, settings.kesehatan_employee_rate)
 	if not employee.get("bpjs_jht_exempt"):
-		amounts[roles.JHT_EMPLOYER] = pct(wage, settings.jht_employer_rate)
-		amounts[roles.JHT_EMPLOYEE] = pct(wage, settings.jht_employee_rate)
+		amounts[roles.JHT_EMPLOYER] = pct(base, settings.jht_employer_rate)
+		amounts[roles.JHT_EMPLOYEE] = pct(base, settings.jht_employee_rate)
 	if not employee.get("bpjs_jp_exempt"):
 		amounts[roles.JP_EMPLOYER] = pct(jp, settings.jp_employer_rate)
 		amounts[roles.JP_EMPLOYEE] = pct(jp, settings.jp_employee_rate)

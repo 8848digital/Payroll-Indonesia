@@ -1,7 +1,7 @@
 {
  "actions": [],
  "creation": "2026-10-27 17:00:00.000000",
- "modified": "2026-10-27 21:00:00.000000",
+ "modified": "2026-11-19 10:00:00.000000",
  "modified_by": "Administrator",
  "owner": "Administrator",
  "name": "Payroll Indonesia Settings",
@@ -26,6 +26,8 @@
   "progressive_section",
   "progressive_rates",
   "bpjs_tab",
+  "minimum_wage_section",
+  "bpjs_minimum_wage_floor",
   "kesehatan_section",
   "kesehatan_employer_rate",
   "kesehatan_employee_rate",
@@ -123,6 +125,18 @@
    "fieldname": "bpjs_tab",
    "fieldtype": "Tab Break",
    "label": "BPJS"
+  },
+  {
+   "fieldname": "minimum_wage_section",
+   "fieldtype": "Section Break",
+   "label": "Upah Minimum (UMP/UMK)"
+  },
+  {
+   "fieldname": "bpjs_minimum_wage_floor",
+   "fieldtype": "Check",
+   "label": "BPJS from Upah Minimum",
+   "default": "1",
+   "description": "Aktifkan agar iuran BPJS dihitung minimal dari upah minimum (UMK, atau UMP kalau kabupaten/kota belum punya UMK) tempat karyawan bekerja, kalau upah BPJS-nya di bawah itu. Sesuai ketentuan BPJS: batas bawah upah iuran adalah UMP/UMK. Lokasinya diambil dari Employee (Upah Minimum), kalau kosong dari Branch-nya."
   },
   {
    "fieldname": "kesehatan_section",

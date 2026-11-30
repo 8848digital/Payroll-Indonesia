@@ -1,0 +1,190 @@
+{
+ "actions": [],
+ "creation": "2026-11-19 10:00:00.000000",
+ "modified": "2026-11-19 12:20:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "name": "Minimum Wage",
+ "doctype": "DocType",
+ "module": "Payroll Indonesia",
+ "engine": "InnoDB",
+ "custom": 0,
+ "links": [],
+ "field_order": [
+  "wage_type",
+  "year",
+  "column_break_region",
+  "province",
+  "city",
+  "amount_section",
+  "amount",
+  "effective_from",
+  "column_break_amount",
+  "previous_amount",
+  "increase_percent",
+  "decree_section",
+  "decree_no",
+  "decree_date",
+  "column_break_decree",
+  "decree_file",
+  "notes",
+  "title"
+ ],
+ "fields": [
+  {
+   "fieldname": "wage_type",
+   "fieldtype": "Select",
+   "label": "Jenis",
+   "options": "UMP\nUMK",
+   "default": "UMP",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "description": "UMP (Upah Minimum Provinsi) berlaku di seluruh kabupaten/kota dalam provinsi. UMK (Upah Minimum Kabupaten/Kota) berlaku di satu kabupaten/kota dan wajib lebih tinggi dari UMP provinsinya. Keduanya ditetapkan Gubernur setiap tahun dan berlaku mulai 1 Januari (PP 36/2021 jo. PP 51/2023)."
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "label": "Tahun",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_region",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "province",
+   "fieldtype": "Autocomplete",
+   "label": "Provinsi",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Autocomplete",
+   "label": "Kabupaten/Kota",
+   "depends_on": "eval:doc.wage_type=='UMK'",
+   "mandatory_depends_on": "eval:doc.wage_type=='UMK'"
+  },
+  {
+   "fieldname": "amount_section",
+   "fieldtype": "Section Break",
+   "label": "Nilai Upah Minimum (per Bulan)"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Upah Minimum",
+   "options": "IDR",
+   "reqd": 1,
+   "in_list_view": 1,
+   "non_negative": 1,
+   "bold": 1,
+   "description": "Upah bulanan terendah (gaji pokok + tunjangan tetap) untuk pekerja dengan masa kerja kurang dari 1 tahun."
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Berlaku Mulai",
+   "reqd": 1,
+   "description": "Biasanya 1 Januari tahun tersebut."
+  },
+  {
+   "fieldname": "column_break_amount",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_amount",
+   "fieldtype": "Currency",
+   "label": "Tahun Sebelumnya",
+   "options": "IDR",
+   "read_only": 1,
+   "no_copy": 1,
+   "description": "Upah minimum wilayah yang sama tahun sebelumnya, kalau sudah dicatat."
+  },
+  {
+   "fieldname": "increase_percent",
+   "fieldtype": "Percent",
+   "label": "Kenaikan",
+   "read_only": 1,
+   "no_copy": 1,
+   "in_list_view": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "decree_section",
+   "fieldtype": "Section Break",
+   "label": "Dasar Penetapan",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "decree_no",
+   "fieldtype": "Data",
+   "label": "No. Keputusan Gubernur",
+   "description": "Nomor Keputusan/SK Gubernur yang menetapkan upah minimum ini."
+  },
+  {
+   "fieldname": "decree_date",
+   "fieldtype": "Date",
+   "label": "Tanggal Keputusan"
+  },
+  {
+   "fieldname": "column_break_decree",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "decree_file",
+   "fieldtype": "Attach",
+   "label": "File Keputusan"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Catatan"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Judul",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "search_fields": "province,city,year",
+ "sort_field": "year",
+ "sort_order": "DESC",
+ "states": [],
+ "naming_rule": "By script",
+ "quick_entry": 0,
+ "track_changes": 1,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "report": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "report": 1
+  },
+  {
+   "role": "HR User",
+   "read": 1,
+   "report": 1
+  }
+ ]
+}

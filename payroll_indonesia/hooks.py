@@ -42,6 +42,10 @@ app_license = "mit"
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
 
+# the Upah Minimum pickers and note (Minimum Wage, Branch, Employee); ?v=: a plain asset is not fingerprinted, so a
+# browser kept the old one (its styles) after a change: raise it with each change of the file
+app_include_js = ["/assets/payroll_indonesia/js/wage_region.js?v=20261119j"]
+
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
@@ -279,10 +283,26 @@ override_whitelisted_methods = {
 }
 
 doctype_js = {
+	"Branch": "public/js/branch.js",
 	"Payroll Entry": "public/js/payroll_entry.js",
+	"Additional Salary": "public/js/additional_salary.js",
+	"Employee": "public/js/employee.js",
 }
 
 doc_events = {
+	# a new one's employees table split per employee (additional_salary.py)
+	"Additional Salary": {
+		"before_validate": "payroll_indonesia.additional_salary.split_employees",
+		"after_insert": "payroll_indonesia.additional_salary.make_others",
+	},
+	# its TER category under the Tax Status (employee.py)
+	"Employee": {
+		"validate": "payroll_indonesia.employee.set_ter_category",
+	},
+	# a base under the upah minimum where the employee works: said (minimum_wage.py)
+	"Salary Structure Assignment": {
+		"validate": "payroll_indonesia.payroll_indonesia.doctype.minimum_wage.minimum_wage.warn_below_minimum",
+	},
 	"Salary Slip": {
 		"before_validate": "payroll_indonesia.period.set_slip_period",
 		"validate": "payroll_indonesia.salary_slip.note_totals",

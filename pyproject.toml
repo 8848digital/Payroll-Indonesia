@@ -12,13 +12,15 @@ version = "1.0.0"
 dependencies = [
     "frappe>=15.0.0",
     "erpnext>=15.0.0",
-    # Leaving pypika unpinned (previous fix) traded one conflict for
-    # another: uv then couldn't tell which of two implicit resolutions to
-    # use and failed with "conflicting URLs for package `pypika`" instead.
-    # uv's own error names the exact commit frappe 15.123.0 now needs —
-    # pin to that one explicitly so there is only one answer. Update this
-    # if frappe's own pypika pin moves again.
-    "PyPika @ git+https://github.com/frappe/pypika@7ef6e40215d46cd531e8c4e58650b84c11abbd04",
+    # Leaving pypika unpinned traded one conflict for another: uv then
+    # couldn't tell which of two implicit resolutions to use and failed
+    # with "conflicting URLs for package `pypika`" instead. uv's own
+    # error names the exact commit the installed frappe now needs — pin
+    # to that one explicitly so there is only one answer. This drifts out
+    # of sync whenever frappe's own pypika pin moves (it has twice now),
+    # so when this breaks again, take the commit hash straight out of the
+    # uv error message rather than guessing from frappe's current source.
+    "PyPika @ git+https://github.com/frappe/pypika@2c50e6142b2d61d2d243e466fdd5dc03b3d918f2",
 ]
 
 [project.optional-dependencies]

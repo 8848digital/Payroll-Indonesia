@@ -21,6 +21,12 @@ dependencies = [
     # so when this breaks again, take the commit hash straight out of the
     # uv error message rather than guessing from frappe's current source.
     "PyPika @ git+https://github.com/frappe/pypika@2c50e6142b2d61d2d243e466fdd5dc03b3d918f2",
+    # frappe also pins gunicorn to a git commit. uv refuses to resolve a
+    # transitive URL dependency unless the root project redeclares it
+    # directly too — re-pin it here to match frappe's own pin, same as
+    # pypika above. Update to whatever commit frappe's own error names if
+    # this drifts out of sync again.
+    "gunicorn @ git+https://github.com/frappe/gunicorn@bb554053bb87218120d76ab6676af7015680e8b6",
 ]
 
 [project.optional-dependencies]

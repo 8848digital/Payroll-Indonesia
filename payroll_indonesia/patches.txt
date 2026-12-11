@@ -12,3 +12,4 @@ payroll_indonesia.patches.set_default_salary_slip_print_format
 [post_model_sync]
 payroll_indonesia.patches.convert_aph_bulan_to_month_names
 payroll_indonesia.patches.add_aph_monthly_totals_client_script
+payroll_indonesia.patches.hide_imogi_workspaces

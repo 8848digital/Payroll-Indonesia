@@ -5,6 +5,12 @@ app_description = "Payroll Indonesia - Modul Perhitungan BPJS & PPh 21 untuk ERP
 app_email = "hello@imogi.tech"
 app_license = "MIT"
 
+# payroll_indonesia/override/salary_slip.py imports SalarySlip from hrms
+# (falling back to a stub Document on ImportError) — declare the real
+# dependency so `bench install-app` pulls hrms in automatically instead
+# of silently installing in fallback mode.
+required_apps = ["hrms"]
+
 # Includes in <head>
 # ------------------
 
